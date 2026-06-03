@@ -209,18 +209,16 @@ ekall`;
       }
       type();
     }
-
-    function startFallingSymbols() {
-      setInterval(() => {
-        const el = document.createElement('div');
-        el.classList.add('falling');
-        const isSparkle = Math.random() < 0.7; // lebih sering kilauan
-        el.innerText = isSparkle ? '✨' : '✶';
-        el.classList.add(isSparkle ? 'sparkle' : 'yellow-star');
-        el.style.left = Math.random() * 100 + 'vw';
-        el.style.animationDuration = (3 + Math.random() * 2) + 's';
-        document.body.appendChild(el);
-        setTimeout(() => el.remove(), 6000);
+    
+function startFallingSymbols() {
+  setInterval(() => {
+    const el = document.createElement('div');
+    el.classList.add('falling');
+    el.innerText = Math.random() < 0.7 ? '🩷' : '🌸';
+    el.style.left = Math.random() * 100 + 'vw';
+    el.style.animationDuration = (3 + Math.random() * 2) + 's';
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 6000);
       }, 300);
     }
   </script>
